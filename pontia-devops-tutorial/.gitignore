@@ -4,3 +4,10 @@ __pycache__
 **/__pycache__
 *.db    
 **/*.db
+.venv/
+venv/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+__pycache__/
